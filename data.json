@@ -1,0 +1,134 @@
+{
+  "skor": [
+    {
+      "id": 1,
+      "namn": "Nike Air Max",
+      "märke": "Nike",
+      "kategori": "sneakers",
+      "beskrivning": "En bekväm sko för vardagligt bruk.",
+      "bild": "bilder/nike-air-max.jpg",
+      "pris": {
+        "belopp": 1499,
+        "valuta": "SEK",
+        "rabatt": 10
+      },
+      "egenskaper": {
+        "material": "mesh",
+        "vikt": 320,
+        "vattentät": "false"
+      },
+
+      "varianter": [
+        {
+          "id": 101,
+          "storlek": 40,
+          "färg": "Vit",
+          "lagersaldo": 12
+        },
+        {
+          "id": 102,
+          "storlek": 41,
+          "färg": "Svart",
+          "lagersaldo": 9
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "namn": "Adidas Ultraboost",
+      "märke": "Adidas",
+      "kategori": "Löparskor",
+      "beskrivning": "En lätt löparsko med mjuk dämpning.",
+      "bild": "bilder/adidas-ultraboost.jpg",
+      "pris": {
+        "belopp": 1899,
+        "valuta": "SEK",
+        "rabatt": 15
+      },
+      "egenskaper": {
+        "material": "Primeknit",
+        "vikt": 285,
+        "vattentät": false
+      },
+      "varianter": [
+        {
+          "id": 201,
+          "storlek": 42,
+          "färg": "Blå",
+          "lagersaldo": 16
+        },
+        {
+          "id": 202,
+          "storlek": 43,
+          "färg": "Grå",
+          "lagersaldo": 6
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "namn": "Under Armour TriBase Reign",
+      "märke": "Under Armour",
+      "kategori": "Träningsskor",
+      "beskrivning": "En stabil träningssko för gym och styrketräning.",
+      "bild": "bilder/under-armour-tribase.jpg",
+      "pris": {
+        "belopp": 1399,
+        "valuta": "SEK",
+        "rabatt": 20
+      },
+      "egenskaper": {
+        "material": "Textil",
+        "vikt": 340,
+        "vattentät": false
+      },
+      "varianter": [
+        {
+          "id": 301,
+          "storlek": 44,
+          "färg": "Orange",
+          "lagersaldo": 10
+        },
+        {
+          "id": 302,
+          "storlek": 45,
+          "färg": "Beige",
+          "lagersaldo": 4
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "namn": "Puma Future",
+      "märke": "Puma",
+      "kategori": "Fotbollsskor",
+      "beskrivning": "En flexibel fotbollssko för snabba rörelser och bra bollkontroll.",
+      "bild": "bilder/puma-future.jpg",
+      "pris": {
+        "belopp": 1299,
+        "valuta": "SEK",
+        "rabatt": 5
+      },
+      "egenskaper": {
+        "material": "Syntet",
+        "vikt": 240,
+        "vattentät": false
+      },
+      "varianter": [
+        {
+          "id": 401,
+          "storlek": 38,
+          "färg": "Röd",
+          "lagersaldo": 14
+        },
+        {
+          "id": 402,
+          "storlek": 39,
+          "färg": "Grön",
+          "lagersaldo": 3
+        }
+      ]
+    }
+  ]
+}
